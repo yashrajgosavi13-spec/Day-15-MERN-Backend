@@ -53,7 +53,7 @@ Day-15-MERN-Backend/
 
 1. Clone the repository:
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/yashrajgosavi13-spec/Day-15-MERN-Backend.git
 ```
 
 2. Open the project folder:
